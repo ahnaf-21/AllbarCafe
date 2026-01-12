@@ -1,0 +1,346 @@
+*{
+    padding: 0;
+    margin: 0;
+    left: 0;
+    top: 0;
+    box-sizing: border-box;
+}
+
+.body1 {
+    background-image: url(background2.webp);
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 50px;
+    background-color: rgba(13, 15, 8, 0.7);
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    font-size: 20px;
+    transition: .3s;
+}
+
+nav ul li a:hover{
+    opacity: .7;
+}
+
+
+
+.gambar{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    font-weight: bold;   
+    color: black;
+}
+
+p span{
+    color: white;
+}
+
+.card{
+    background-color: rgba(13,15,8,0.7);
+    padding: 30px;
+    border-radius: 20px;
+    color: white;
+    text-shadow: 2px 2px 2px red;
+    transition: .3s;
+}
+
+.card:hover{
+    transform: scale(1.02);
+}
+
+.isi{
+    width: 30rem;
+    margin-left: 20px;
+}
+
+.cafe{
+    width: 30rem;
+}
+
+.gambarkanan{
+    margin-top: 20px;
+    
+}
+
+.bawah {
+    background-color: rgba(13, 15, 8, 0.7);
+    padding: 30px;
+    border-radius: 20px;
+    color: white;
+    text-shadow: 2px 2px 2px red;
+    width: 40%;
+    margin-top: 20px;
+    transition: .3s;
+}
+
+.bawah:hover{
+    transform: scale(1.02);
+}
+
+footer{
+    margin-top: 60px;
+    background-color: rgba(0,0,0,0.75);
+    padding-top: 40px;
+    color: white;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 30px;
+}
+
+.footer-brand h2{
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.footer-brand p{
+    width: 250px;
+    opacity: .8;
+    line-height: 20px;
+}
+
+.footer-link h3,
+.footer-contact h3 {
+    margin-bottom: 12px;
+}
+
+.footer-link ul{
+    list-style: none;
+    padding: 0;
+}
+
+.footer-link ul li{
+    margin: 6px 0;
+}
+
+.footer-link ul li a{
+    text-decoration: none;
+    color: white;
+    opacity: 0.7;
+    transition: .3s;
+}
+
+.footer-link ul li a:hover{
+    opacity: 1;
+}
+
+.copy{
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding: 10px;
+    font-size: 14px;
+    opacity: .8;
+}
+
+/* halaman 2 */
+
+
+
+.body2 {
+    background-image: url(alam\ back.jpg);
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.wisata {
+    
+    margin: 25px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 12px;
+    display: flex;
+    font-weight: bold;
+    gap: 20px;
+    align-items: center;
+    transition: .3s;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    background: transparent;
+    backdrop-filter: blur(10px);
+}
+
+.wisata:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.18);
+}
+
+.wisata img {
+    width: 260px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.wisata img:hover {
+    transform: scale(1.05);
+}
+
+
+/* halaman 3 */
+
+
+.body3{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(alam\ back.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.detailwisata{
+    width: 100%;
+    padding: 40px;
+    margin: 30px auto;
+    display: flex;
+    gap: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    background-color: rgba(255,255,255,0.12);
+    transition: .3s;
+    color: white;
+}
+
+.detailwisata:hover{
+    transform: translateY(-6px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.18);
+}
+
+.detailwisata img{
+    width: 270px;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.detailwisata img:hover{
+    transform: scale(1.05);
+}
+
+.detailwisata h3{
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 2px black;
+}
+
+.detailwisata p{
+    font-size: 17px;
+    margin: 5px 0;
+}
+
+.detailwisata div{
+    width: 60%;
+}
+
+
+
+/* halaman 4 */
+
+
+.body4 {
+    background-image: url(cofe\ back.jpg);
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cafe {
+    background-color: #ffffff;
+    margin: 25px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 12px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    transition: .3s;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    font-weight: bold;
+    background: transparent;
+    backdrop-filter: blur(10px);
+}
+
+.cafe:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.18);
+}
+
+.cafe img {
+    width: 260px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.cafe img:hover {
+    transform: scale(1.05);
+}
+
+
+
+/* halaman 5 */
+
+
+
+.body5 {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(cofe\ back.jpg);
+}
+
+.detailcafe {
+    width: 100%;
+    padding: 40px;
+    margin: 30px auto;
+    display: flex;
+    gap: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    background-color: rgba(255,255,255,0.12);
+    transition: .3s;
+    color: white;
+}
+
+.detailcafe:hover {
+    transform: translateY(-6px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.18);
+}
+
+.detailcafe img {
+    width: 270px;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.detailcafe img:hover {
+    transform: scale(1.05);
+}
+
+.detailcafe h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 2px black;
+}
+
+.detailcafe p {
+    font-size: 17px;
+    margin: 5px 0;
+}
+
+.detailcafe div {
+    width: 60%;
+}
